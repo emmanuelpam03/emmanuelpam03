@@ -17,6 +17,6 @@ You can find more about me and what I've been building on my [**portfolio**](htt
 - 🏊 I enjoy swimming and going to the gym.
 - 📸 I like photography and exploring new places.
 - 💻 I learn best by building things and experimenting with new technologies.
-- 🌍 I'm originally from Nigeria and currently doing my BSc Computer Science in Mauritius.
+- 🌍 I'm originally from Nigeria and currently living in Mauritius.
 
 Always happy to connect with other developers and people building interesting things!
